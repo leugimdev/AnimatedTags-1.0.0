@@ -1,0 +1,27 @@
+# Intervalo entre quadros em ticks (20 ticks = 1 segundo).
+intervalo: 10
+
+# A tag com maior prioridade e permissão ganha. Deixe a permissão vazia
+# para disponibilizar uma tag a todos os jogadores.
+tags:
+  admin:
+    permissao: tags.admin.tag
+    prioridade: 100
+    quadros:
+      - '&4&lADMIN &r'
+      - '&c&lADMIN &r'
+      - '&f&lADMIN &r'
+      - '&c&lADMIN &r'
+  vip:
+    permissao: tags.vip
+    prioridade: 50
+    quadros:
+      - '&6&lVIP &r'
+      - '&e&lVIP &r'
+      - '&f&lVIP &r'
+      - '&e&lVIP &r'
+  membro:
+    permissao: ''
+    prioridade: 0
+    quadros:
+      - '&7MEMBRO &r'

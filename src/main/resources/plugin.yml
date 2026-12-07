@@ -1,0 +1,17 @@
+﻿name: TagsAnimadas
+main: com.leugim.tagsanimadas.TagsAnimadas
+version: 1.0.0
+author: LeugimDev
+commands:
+  tags:
+    description: Recarrega as tags animadas.
+    usage: /tags reload
+    permission: tags.admin
+permissions:
+  tags.admin:
+    description: Permite recarregar a configuração.
+    default: op
+  tags.vip:
+    default: false
+  tags.admin.tag:
+    default: false
